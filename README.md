@@ -37,7 +37,6 @@ panas-bumi-monte-carlo/
 ├── .gitignore
 ├── geoterm_panas_bumi.py        # program utama
 ├── PANDUAN_GITHUB.md            # langkah upload ke GitHub
-├── PROGRES_CHAT.md              # catatan progres pengerjaan
 └── hasil/
     ├── grafik_1_histogram_diperjelas.png
     ├── grafik_2_difusi_diperjelas.png
