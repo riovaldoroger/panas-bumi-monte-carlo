@@ -538,6 +538,11 @@ def grafik_3_scatter(b_samples, s_samples, daya_mc):
     ax.scatter(b_samples[idx_max] * 1000.0, s_samples[idx_max], marker="*", s=170,
                color="white", edgecolors="black", linewidths=0.8,
                label=f"Daya maksimum = {daya_mc[idx_max]:.3f} MW")
+    # Garis k_eq = k_krit: b = (12 k_krit s)^(1/3). Di kiri garis tidak ada penalti.
+    s_garis = np.linspace(s_min, s_max, 200)
+    b_garis = (12.0 * k_krit * s_garis) ** (1.0 / 3.0) * 1000.0
+    ax.plot(b_garis, s_garis, color="black", linestyle="--", linewidth=1.5,
+            label="k_eq = k_krit")
     ax.legend(loc="best", fontsize=9)
 
     fig.text(
