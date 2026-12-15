@@ -9,7 +9,7 @@ Proyek Fisika Komputasi. Program Python untuk memperkirakan panas tersimpan dan 
 | 1 | Angelica Putri Prasetya | 2404876 |
 | 2 | Mohamad Ali Rasidin | 2402071 |
 | 3 | Radin Alyandru Keufkahfi | 2401726 |
-| 4 | Riovaldo Roger Gilalo Ilhami | 2405696 |
+| 4 | Riovaldo Roger Ilhami Gilalo | 2405696 |
 
 Kelompok 2, Kelas Fisika-5D. Program Studi Fisika, FPMIPA, Universitas Pendidikan Indonesia.
 
